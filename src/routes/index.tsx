@@ -1557,7 +1557,7 @@ const BODY = `
         <p class="text-sm text-[color:var(--muted)] mt-4 max-w-sm leading-relaxed">Estética capilar, facial e corporal com protocolos personalizados, tecnologia avançada e foco em resultados naturais. Saúde e autoestima começam pelo cuidado.</p>
         <p class="text-xs text-[color:var(--muted)] mt-4"><strong class="text-[color:var(--ink)]">COREN-PR 451.408</strong> · Enfermeira Esteta · Especialista em Saúde Pública e Estética Avançada.</p>
         <p class="text-xs text-[color:var(--muted)] mt-2"><strong class="text-[color:var(--ink)]">Credenciada <a href="https://dnavital.com.br" target="_blank" title="Consultar o site" class="underline hover:opacity-80">DNA Vital</a> e <a href="https://abrattec.com.br" target="_blank" title="Consultar o site" class="underline hover:opacity-80">ABRATTEC</a>:</strong> Terapeuta Capilar e Tricologia.</p>
-        <p class="text-xs text-[color:var(--muted)] mt-2"><strong class="text-[color:var(--ink)]">Atendimento:</strong> Mediante Agendamento - Av. Sete de Setembro, 2451, Rebouças - Curitiba/PR. Ed. 7th Avenue - Torre Chelsea 12º Andar Sala 1201</p>
+        <p class="text-xs text-[color:var(--muted)] mt-2"><strong class="text-[color:var(--ink)]">Atendimento:</strong> Mediante Agendamento - Av. Sete de Setembro, 2451, Rebouças - Curitiba/Paraná. Ed. 7th Avenue - Torre Chelsea 12º Andar Sala 1201.</p>
         
       </div>
       <div>
